@@ -17,6 +17,10 @@ Copies of the Google Fonts that the sites under `jdinkla.github.io` use. The sit
 
 The full address also works in local previews and in standalone files.
 
+To switch an existing site, run `node switch-site.mjs <path to its checkout>`. It replaces every Google
+Fonts link in tracked files and fails if one is left over, for example because the fonts are not in
+`fonts.json` yet. The entry must match the address in the site exactly.
+
 ## Rules
 
 - **Never rename or delete a published stylesheet or font file.** Sites depend on them.
